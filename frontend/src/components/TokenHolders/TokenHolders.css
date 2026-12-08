@@ -1,0 +1,79 @@
+/* Ownership records on the property page (FYP-2 Mid) */
+.holder-party {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.holder-name {
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.holder-share {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 120px;
+}
+
+.holder-bar {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-low);
+  overflow: hidden;
+  min-width: 48px;
+}
+
+.holder-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--primary);
+}
+
+.holder-alert {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--warning-soft);
+  color: var(--warning);
+  font-size: 0.87rem;
+}
+
+/* ledger event tags */
+.tx-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tx-tag.led-issued {
+  background: var(--surface-low);
+  color: var(--text-muted);
+}
+
+.tx-tag.led-buy {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.tx-tag.led-move {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+@media (max-width: 720px) {
+  .holder-share {
+    min-width: 90px;
+  }
+}

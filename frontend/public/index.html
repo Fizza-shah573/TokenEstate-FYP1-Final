@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f131b" />
+    <meta
+      name="description"
+      content="TokenEstate — Blockchain-based real estate tokenization platform. Own fractions of verified properties as ERC-20 tokens."
+    />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <!-- Fonts: Plus Jakarta Sans (headings), Inter (body), JetBrains Mono (numbers, addresses) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols icon font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=block"
+      rel="stylesheet"
+    />
+
+
+    <!-- Icon-font safety net.
+         The icons are a web font from Google. If that request fails - no
+         internet, a blocked CDN, a captive portal in a lecture room - the
+         browser falls back to a normal font and renders the ligature NAMES
+         instead of the symbols, so buttons start reading "mail", "lock",
+         "visibility". This marks the page when the font did not arrive so the
+         stylesheet can hide the text instead of printing it. -->
+    <script>
+      (function () {
+        var root = document.documentElement;
+        function ready() {
+          root.classList.remove("icons-unavailable");
+          root.classList.add("icons-ready");
+        }
+        function fail() {
+          if (!root.classList.contains("icons-ready")) root.classList.add("icons-unavailable");
+        }
+        function check() {
+          if (!document.fonts || !document.fonts.load) return ready();
+          document.fonts.load('20px "Material Symbols Outlined"', "home").then(function (faces) {
+            faces && faces.length ? ready() : fail();
+          }, fail);
+        }
+        if (document.readyState === "complete") check();
+        else window.addEventListener("load", check);
+        setTimeout(fail, 8000);
+      })();
+    </script>
+
+    <title>TokenEstate | Real Estate Tokenization</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run TokenEstate.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

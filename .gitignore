@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build outputs
+frontend/build/
+frontend/dist/
+
+# Hardhat
+blockchain/cache/
+blockchain/artifacts/
+
+# Written by the deploy script: the registry address and ABIs for THIS machine's
+# chain. Each phase and each clone creates its own, so it must not be committed.
+backend/blockchain/contracts.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

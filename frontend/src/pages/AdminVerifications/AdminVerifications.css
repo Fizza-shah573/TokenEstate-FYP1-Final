@@ -1,0 +1,76 @@
+
+/* ── Change requests: owners' edits to live listings ── */
+
+.change-list {
+  display: grid;
+  gap: 14px;
+}
+
+.change-card {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-low);
+}
+
+.change-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.change-head strong {
+  display: block;
+  font-size: 0.97rem;
+  margin-bottom: 2px;
+}
+
+.change-head .text-faint {
+  font-size: 0.8rem;
+}
+
+.change-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.change-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 10px 0 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.change-note.warn {
+  color: var(--warning, #eab308);
+}
+
+.change-table td.was {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(239, 68, 68, 0.6);
+}
+
+.change-table td.will {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.change-table td {
+  word-break: break-word;
+  max-width: 300px;
+}
+
+@media (max-width: 640px) {
+  .change-actions .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,237 @@
+/* ===== Property Card ===== */
+.pcard {
+  background: var(--surface-low);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pcard:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+  box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.8);
+}
+
+.pcard-media {
+  position: relative;
+  height: 290px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.pcard-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pcard:hover .pcard-media img {
+  transform: scale(1.04);
+}
+
+.pcard-noimg {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text-faint);
+  font-size: 13px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--surface) 0 12px,
+    var(--surface-low) 12px 24px
+  );
+}
+
+.pcard-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--surface-low) 0%,
+    rgba(24, 28, 35, 0.55) 35%,
+    rgba(24, 28, 35, 0) 65%
+  );
+  pointer-events: none;
+}
+
+.pcard-top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pcard-top-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.pcard-loc {
+  color: var(--secondary);
+  text-transform: none;
+  letter-spacing: 0;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pcard-bottom {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.pcard-title-wrap {
+  min-width: 0;
+}
+
+.pcard-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.pcard-title {
+  font-size: 23px;
+  font-weight: 700;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pcard-price {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.pcard-price span {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pcard-price strong {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.pcard-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pcard-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-lowest);
+}
+
+.pcard-kpis span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 4px;
+}
+
+.pcard-kpis strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pcard-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pcard-progress-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.pcard-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pcard-contract {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.pcard-sep {
+  color: var(--outline-variant);
+}
+
+/* Compact variant used as a live preview in the admin form */
+.pcard-preview .pcard-media {
+  height: 200px;
+}
+.pcard-preview .pcard-title {
+  font-size: 19px;
+}
+.pcard-preview .pcard-kpis {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.pcard-preview .pcard-cta {
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+@media (max-width: 640px) {
+  .pcard-media {
+    height: 230px;
+  }
+  .pcard-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pcard-title {
+    font-size: 19px;
+    white-space: normal;
+  }
+  .pcard-cta {
+    width: 100%;
+  }
+}

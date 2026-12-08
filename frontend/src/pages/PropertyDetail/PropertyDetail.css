@@ -1,0 +1,320 @@
+/* ===== Property Detail ===== */
+.pd-header {
+  margin: 14px 0 24px;
+}
+
+.pd-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pd-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 14px 0 10px;
+}
+
+.pd-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.pd-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pd-meta .material-symbols-outlined {
+  color: var(--primary);
+}
+
+/* Gallery */
+.pd-main-img {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.pd-main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-noimg {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--text-faint);
+  background: repeating-linear-gradient(135deg, var(--surface) 0 12px, var(--surface-low) 12px 24px);
+}
+
+.pd-img-count {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+}
+
+.pd-thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.pd-thumb {
+  width: 96px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid transparent;
+  opacity: 0.6;
+  transition: all 0.15s;
+}
+
+.pd-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-thumb:hover {
+  opacity: 0.9;
+}
+
+.pd-thumb.active {
+  border-color: var(--primary);
+  opacity: 1;
+}
+
+.pd-description {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.75;
+  white-space: pre-line;
+}
+
+/* Key/value tokenomics */
+.pd-kv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+}
+
+.pd-kv-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 13px;
+}
+
+.pd-kv-row > span:first-child {
+  color: var(--text-faint);
+}
+
+.pd-kv-row strong {
+  font-weight: 600;
+  text-align: right;
+}
+
+.pd-capcheck {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+/* Console */
+.pd-console {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pd-console::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary-strong), var(--secondary));
+}
+
+.pd-console-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pd-price {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pd-price span {
+  font-size: 13px;
+}
+
+.pd-price strong {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.pd-funding {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pd-funding-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.pd-console-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-lowest);
+}
+
+.pd-console-grid span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 3px;
+}
+
+.pd-console-grid strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pd-console-note {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-faint);
+  line-height: 1.5;
+  margin-top: -6px;
+}
+
+.pd-console-note .material-symbols-outlined {
+  color: var(--secondary);
+  margin-top: 1px;
+}
+
+.pd-connected {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.pd-verified .panel-title h3 {
+  font-size: 15px;
+}
+
+.pd-verified .panel-title p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .pd-header h1 {
+    font-size: 28px;
+  }
+  .pd-kv {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Ownership split (for sale vs retained) */
+.pd-split {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pd-split-bar {
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--surface-highest);
+}
+
+.pd-split-sale {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-strong), var(--primary));
+}
+
+.pd-split-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.pd-split-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pd-split-legend b {
+  color: var(--text);
+}
+
+.pd-split-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.dot-sale {
+  background: var(--primary);
+}
+
+.dot-kept {
+  background: var(--surface-highest);
+  border: 1px solid var(--border-strong);
+}

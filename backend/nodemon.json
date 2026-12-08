@@ -1,0 +1,7 @@
+{
+  "_comment": "Without this, nodemon restarts the server whenever ANY file under backend/ changes. That includes blockchain/contracts.json (written by the deploy script) and uploaded images, and a restart in the middle of a request kills it with no reply.",
+  "watch": ["server.js", "config", "controllers", "middleware", "models", "routes", "utils"],
+  "ext": "js,json",
+  "ignore": ["blockchain/*", "uploads/*", "node_modules/*", "scripts/*"],
+  "delay": 500
+}

@@ -1,0 +1,179 @@
+/* ===== Wallet Connect Modal ===== */
+.wcm {
+  text-align: center;
+  padding: 32px 28px 24px;
+}
+
+.wcm::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+}
+
+.wcm-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.wcm-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 10px 0 8px;
+}
+
+.wcm-subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.wcm-wallet-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-lowest);
+  border: 1px solid var(--border-strong);
+  text-align: left;
+}
+
+.wcm-fox {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: rgba(246, 133, 27, 0.1);
+  border: 1px solid rgba(246, 133, 27, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wcm-wallet-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wcm-wallet-name {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.wcm-wallet-desc {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+/* Steps */
+.wcm-steps {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 24px 0 20px;
+}
+
+.wcm-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 64px;
+}
+
+.wcm-step-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--surface-high);
+  color: var(--text-faint);
+  border: 1px solid var(--border);
+  transition: all 0.25s;
+}
+
+.wcm-step.active .wcm-step-num {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: transparent;
+  box-shadow: var(--glow-primary);
+}
+
+.wcm-step-label {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.wcm-step.active .wcm-step-label {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.wcm-step-line {
+  flex: 0 0 44px;
+  height: 2px;
+  margin-top: 15px;
+  background: var(--surface-highest);
+  transition: background 0.25s;
+}
+
+.wcm-step-line.active {
+  background: var(--primary);
+}
+
+/* Network */
+.wcm-network {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-low);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.wcm-network-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wcm-network-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.6);
+}
+
+.wcm-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--text-faint);
+  line-height: 1.5;
+}
+
+.wcm-note .material-symbols-outlined {
+  margin-top: 1px;
+}

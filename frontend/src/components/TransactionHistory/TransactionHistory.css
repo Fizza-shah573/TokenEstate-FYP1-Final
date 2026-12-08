@@ -1,0 +1,55 @@
+/* Transaction history panel on the profile page */
+
+.tx-history {
+  margin-top: 20px;
+}
+
+.tx-history .page-header-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tx-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tx-tag.tx-buy {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.tx-tag.tx-in {
+  background: var(--info-soft, rgba(80, 150, 255, 0.12));
+  color: var(--info, #6ba6ff);
+}
+
+.tx-tag.tx-out {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.tx-tag.tx-issued {
+  background: var(--surface-low);
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .tx-history .panel-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .tx-history .page-header-actions .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}

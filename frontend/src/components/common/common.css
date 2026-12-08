@@ -1,0 +1,84 @@
+/* ===== Brand logo ===== */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  height: 34px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-text {
+  font-family: var(--font-head);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.brand-text span {
+  color: var(--primary);
+}
+
+.brand-lg .brand-icon {
+  height: 44px;
+}
+.brand-lg .brand-text {
+  font-size: 24px;
+}
+
+.brand-sm .brand-icon {
+  height: 28px;
+}
+.brand-sm .brand-text {
+  font-size: 16px;
+}
+
+.metamask-logo {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ===== Confirm dialog ===== */
+.confirm-modal {
+  max-width: 420px;
+  text-align: center;
+}
+
+.confirm-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.confirm-icon.danger {
+  background: var(--error-soft);
+  color: var(--error-strong);
+}
+
+.confirm-modal h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.confirm-modal p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.confirm-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}

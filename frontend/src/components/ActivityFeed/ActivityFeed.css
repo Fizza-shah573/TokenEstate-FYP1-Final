@@ -1,0 +1,72 @@
+/* ===== Activity feed & ledger ===== */
+.feed {
+  padding: 20px;
+}
+
+.feed-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.feed-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feed-title h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.feed-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.feed-item {
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.feed-item:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.feed-item-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+.feed-item p {
+  font-size: 13px;
+}
+
+.feed-tx {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.feed-tx .material-symbols-outlined {
+  color: var(--primary);
+}
+
+.ledger-table {
+  min-width: 640px;
+}
+
+.ledger-empty {
+  margin-top: 16px;
+}

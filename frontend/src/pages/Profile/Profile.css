@@ -1,0 +1,130 @@
+/* Profile page: built only from the existing TokenEstate theme variables */
+
+.profile-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.profile-status-text {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-status-text p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.profile-status.is-pending {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: linear-gradient(0deg, var(--warning-soft), var(--warning-soft)), var(--surface-low);
+}
+
+.profile-status.is-rejected {
+  border-color: rgba(239, 68, 68, 0.35);
+  background: linear-gradient(0deg, var(--error-soft), var(--error-soft)), var(--surface-low);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.profile-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.profile-type {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  background: var(--bg-lowest);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profile-type .material-symbols-outlined {
+  color: var(--text-faint);
+}
+
+.profile-type b {
+  font-size: 14px;
+}
+
+.profile-type span:last-child {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.profile-type.current {
+  border-color: var(--border-focus);
+  background: var(--primary-soft);
+}
+
+.profile-type.current .material-symbols-outlined {
+  color: var(--primary);
+}
+
+.profile-wallet {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-lowest);
+  margin-bottom: 16px;
+}
+
+.profile-wallet-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.profile-wallet-text span {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.profile-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--text-faint);
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.profile-reason {
+  display: block;
+  color: var(--error);
+  font-size: 12px;
+  margin-top: 4px;
+  max-width: 260px;
+}
+
+@media (max-width: 1024px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .profile-types {
+    grid-template-columns: 1fr;
+  }
+}
